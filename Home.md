@@ -16,4 +16,8 @@ Maitriser les techniques de conceptions
 Un cahier des charges (l'expression d'un besoin) est "**la base de test**" et on va tester les exigences _"requirements"_ liées à cette base de test.
 Nous avons donc une liste des exigences. En ce basant sur ces exigences, nous mettons en place un **travail de conception** de test qui couvre ces exigences.  
 Pour chaque exigence on définie sa criticité.  
+## vocab
+* MEP Mise En Production
+* Réunion de Go-No go (Réunion où est prise la décision d'y aller ou pas)
+
 
